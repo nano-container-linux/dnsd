@@ -4,15 +4,15 @@ go 1.27.3
 
 require (
 	github.com/hashicorp/hcl/v2 v2.25.0
-	github.com/miekg/dns v1.1.73
-	github.com/nano-container-linux/libdnsd v0.0.0-20261112183713-cdc317ab9ef6
+	github.com/miekg/dns v1.1.74
+	github.com/nano-container-linux/libdnsd v0.0.0-20261213022032-4e1a79384510
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rs/zerolog v1.35.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/zclconf/go-cty v1.20.0
-	golang.org/x/crypto v0.59.0
-	google.golang.org/grpc v1.85.0
+	golang.org/x/crypto v0.61.0
+	google.golang.org/grpc v1.86.0
 )
 
 require (
@@ -40,12 +40,12 @@ require (
 	github.com/spf13/pflag v1.0.10 // indirect
 	github.com/subosito/gotenv v1.6.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/mod v0.42.0 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/mod v0.43.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
-	golang.org/x/tools v0.52.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20260817212433-ac3dfec99bb1 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
+	golang.org/x/tools v0.53.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260921155816-b14227669459 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
